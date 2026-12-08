@@ -1,7 +1,7 @@
-exported_at=2026-12-07 14:00:13
+exported_at=2026-12-08 14:00:10
 source=Oracle SID=new
-invoice_count=1865
-receipt_count=4199
-latest_invoice_date=2026-12-07
-latest_receipt_date=2026-12-07
+invoice_count=1877
+receipt_count=4216
+latest_invoice_date=2026-12-08
+latest_receipt_date=2026-12-08
 errors=0
