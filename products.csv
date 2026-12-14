@@ -5,11 +5,11 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 7,Brake Shoe Gold ZIP,Pack,1,1,1,Y,2570
 8,"CAM SHAFT SOHRAB""ZIP1""",Pack,21,1,1,Y,485
 9,Carton Dachi,Pack,1,1,1,Y,-165
-10,Chain 420-104L ODT (ZIP),Pack,1,1,1,Y,-879
+10,Chain 420-104L ODT (ZIP),Pack,1,1,1,Y,-889
 11,Chain Heavy Duty 420H-104L ODT (ZIP),Pack,1,1,1,Y,-2967
 12,Chain Kit ZIP 1 Box Gold,Pack,1,1,1,Y,-1937
-13,Chain Kit ZIP 1 Box Red,Pack,1,1,1,Y,781
-14,Chain Kit ZIP 1 Carton,Pack,1,1,1,Y,-4021
+13,Chain Kit ZIP 1 Box Red,Pack,1,1,1,Y,771
+14,Chain Kit ZIP 1 Carton,Pack,1,1,1,Y,-4031
 15,Focus CD 70 Double Chrome (ZIP),Pack,1,1,1,Y,0
 16,Gear Transmission CD 70,Pack,1,1,1,Y,300
 17,Lock C-Long 50 mm,Pack,1,1,1,Y,0
@@ -21,20 +21,20 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 23,Spoke 2.25-17,Pack,1,1,1,Y,-165
 24,Spoke 2.50-17,Pack,1,1,1,Y,-1838
 25,Spoke 300-17 Long Nipple,Pack,1,1,1,Y,-4987
-26,Spoke/Chain Packing theli (ZIP),Pack,1,1,1,Y,257
-27,Sprocket Packing theli (ZIP) Big,Pack,1,1,1,Y,-3461
-28,Sprocket Packing theli (ZIP) Small,Pack,1,1,1,Y,-1656
+26,Spoke/Chain Packing theli (ZIP),Pack,1,1,1,Y,247
+27,Sprocket Packing theli (ZIP) Big,Pack,1,1,1,Y,-3471
+28,Sprocket Packing theli (ZIP) Small,Pack,1,1,1,Y,-1666
 29,Sticker 700 ml Dachi Oil 700 ML,Pack,1,1,1,Y,-1980
 30,Tags Dachi QR Code,Pack,1,1,1,Y,-1980
 31,ZIP ATF 1L,Pack,1,1,1,Y,-50
 32,ZIP Battery,Pack,1,1,1,Y,0
-33,ZIP Brake Shoe Gold w/o Packing,Pack,1,1,1,Y,-3396
+33,ZIP Brake Shoe Gold w/o Packing,Pack,1,1,1,Y,-3406
 34,ZIP Gear Oil 1 Litre,Pack,1,1,1,Y,-133
 35,ZIP SF/CD 20w50 4 X 4,Pack,1,1,1,Y,0
 36,ZIP SF/CD 20w50 4 X 5,Pack,1,1,1,Y,0
 37,ZIP Sprocket 14-T Black Powder Coating 8 Per Khapa Half Pres,Pack,1,1,1,Y,-754
-38,ZIP Sprocket 15-T Black Powder Coating 8 Per Khapa Half Pres,Pack,1,1,1,Y,-3604
-39,ZIP Sprocket 38-T Black Powder Coating 8 Per Khapa Half Pres,Pack,1,1,1,Y,-3604
+38,ZIP Sprocket 15-T Black Powder Coating 8 Per Khapa Half Pres,Pack,1,1,1,Y,-3614
+39,ZIP Sprocket 38-T Black Powder Coating 8 Per Khapa Half Pres,Pack,1,1,1,Y,-3614
 40,ZIP Sprocket 41-T Black Powder Coating 8 Per Khapa Half Pres,Pack,1,1,1,Y,-1274
 41,Lock C-Long 30 mm,Pack,1,1,1,Y,29
 42,Fuel Cock With Key,Pack,1,1,1,Y,0
@@ -88,16 +88,16 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 92,Roller Theli (ZIP),Pack,1,1,1,Y,0
 93,ZIP Chimta Bush CD-70,Pack,1,1,1,Y,-501
 94, SPARK PLUG C7HSA H.D.R,Pack,21,1,1,Y,-29
-95,ZIP 1 PUSH LOCK,Pack,21,1,1,Y,14
+95,ZIP 1 PUSH LOCK,Pack,21,1,1,Y,7
 96,ZIP 1HEAD COMPLETE EURO,Pack,21,1,1,Y,2
 97,WHEEL RIM SET,Pack,21,1,1,Y,7
-98,ZIP 1 MAGNET COIL RING HERO,Pack,21,1,1,Y,136
-99,ZIP 1 MAGNET COIL RING CDI 70,Pack,21,1,1,Y,626
-100,ZIP 1 BRAKE SHOE FMC,Pack,1,1,1,Y,786
+98,ZIP 1 MAGNET COIL RING HERO,Pack,21,1,1,Y,134
+99,ZIP 1 MAGNET COIL RING CDI 70,Pack,21,1,1,Y,603
+100,ZIP 1 BRAKE SHOE FMC,Pack,1,1,1,Y,766
 101,PRESURE PLATE SET-ZIP 1,Pack,21,1,1,Y,1758
-102,MAGNET COMPLETE CDI-70 ZIP 1,Pack,21,1,1,Y,-310
+102,MAGNET COMPLETE CDI-70 ZIP 1,Pack,21,1,1,Y,-313
 103,SILENCER ZIP 1,Pack,21,1,1,Y,0
-104,CYLINDER KIT 78CM ZIP 1,Pack,21,1,1,Y,218
+104,CYLINDER KIT 78CM ZIP 1,Pack,21,1,1,Y,216
 105,CYLINDER KIT 72CM ZIP 1,Pack,21,1,1,Y,76
 106,CYLINDER KIT 97CM ZIP 1,Pack,21,1,1,Y,88
 107,BATTERY NS 40,Pack,21,1,1,Y,6
@@ -113,7 +113,7 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 117,REAR SHOCK GENUINE TYPE BLK-ZIP 1,Pack,21,1,1,Y,5
 118,REAR SHOCK CDI-125 ZIP 1,Pack,21,1,1,Y,32
 119,"FRONT SHOCK JH.90 ""ZIP""",Pack,21,1,1,Y,11
-120,"FRONT SHOCK CDI.70 ""ZIP""",Pack,21,1,1,Y,-1
+120,"FRONT SHOCK CDI.70 ""ZIP""",Pack,21,1,1,Y,-7
 121,"REAR SHOCK JH90 BLK""ZIP""",Pack,21,1,1,Y,2
 122,REAR SHOCK HONDA TYPE BLK ZIP,Pack,21,1,1,Y,37
 123,ONLY FRY WHEEL MAGNET ZIP 1,Pack,21,1,1,Y,300
@@ -128,7 +128,7 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 132,CHAIN LOCK 530 LINK,Pack,21,1,1,Y,-100
 133,MAGNET PLATE CDI70,Pack,21,1,1,Y,400
 134,COIL PLATE COMPLETE CDI70 ZIP 1,Pack,21,1,1,Y,-44
-135,CARBURETOR PZ27 CDI 125 ZIP1,Pack,21,1,1,Y,63
+135,CARBURETOR PZ27 CDI 125 ZIP1,Pack,21,1,1,Y,55
 136,PISTON GN5/STD,Pack,21,1,1,Y,200
 137,PISTON CG125/50,Pack,21,1,1,Y,0
 138,PISTON CG125/100,Pack,21,1,1,Y,0
@@ -136,8 +136,8 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 140,SPARK PLUG NIN C7HSA,Pack,21,1,1,Y,200
 141,FRONT SHOCK ROD JH90 ZIP 1,Pack,21,1,1,Y,36
 142,"REAR SHOCK JH90 RED""ZIP""",Pack,21,1,1,Y,4
-143,CARBURETOR PZ22 ZIP 1,Pack,21,1,1,Y,-3
-144,C.D.I GUTKA COIL CDI 70 ZIP1,Pack,21,1,1,Y,980
+143,CARBURETOR PZ22 ZIP 1,Pack,21,1,1,Y,-6
+144,C.D.I GUTKA COIL CDI 70 ZIP1,Pack,21,1,1,Y,930
 145,CHAIN KIT 41/14 KIXX,Pack,21,1,1,Y,-50
 146,CHAIN KIT 38/15 KIXX,Pack,21,1,1,Y,-149
 147,PLUG COIL STAR,Pack,21,1,1,Y,0
@@ -148,7 +148,7 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 152,SPROKET SET 41/14,Pack,21,1,1,Y,50
 153,REAR SPROKET 38T,Pack,21,1,1,Y,30
 154,CARBURETOR PZ18 EURO2,Pack,21,1,1,Y,67
-155,SPOKE 2X50X17 ZIP 1,Pack,21,1,1,Y,392
+155,SPOKE 2X50X17 ZIP 1,Pack,21,1,1,Y,380
 156,"CHAIN KIT""CG125"" MAK 4",Pack,21,1,1,Y,20
 157,METER CASE LED SHINE UNIQUE ZIP1,Pack,21,1,1,Y,62
 158,METER CASE LED SHINE SUPER POWER ZIP1,Pack,21,1,1,Y,116
@@ -163,7 +163,7 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 167,"PIOSTON KIT SOHRAB""100"" ZIP1",Pack,21,1,1,Y,0
 168,"PISTON KIT SOHRAB""150"" ZIP1",Pack,21,1,1,Y,120
 169,"PISTON KIT SOHRAB""100"" ZIP1",Pack,21,1,1,Y,105
-170,SPOKE 300X17 ZIP 1,Pack,21,1,1,Y,364
+170,SPOKE 300X17 ZIP 1,Pack,21,1,1,Y,352
 171,"METER LED SHINE""HI SPEED"" ZIP1",Pack,21,1,1,Y,19
 172,"PISTON KIT GN5""100"" ZIP 1",Pack,21,1,1,Y,177
 173,"PISTON KIT GN5""STD"" ZIP 1",Pack,21,1,1,Y,93
@@ -177,15 +177,15 @@ pcode,pname,pack_name,category_id,rate_pack,rate_lose,active,in_hand
 181,"ASSEMBLY SWITCH""ZIP 1""",Pack,21,1,1,Y,467
 182,WIRING CDI125 XANADU TAIWAN,Pack,21,1,1,Y,88
 183,WIRING CDI170 XANADU TAIWAN,Pack,21,1,1,Y,40
-184,"SPARK PLUG C7HSA""ZIP1""",Pack,21,1,1,Y,7010
+184,"SPARK PLUG C7HSA""ZIP1""",Pack,21,1,1,Y,6990
 185,"CARBURETOR PZ26""ZIP1""",Pack,21,1,1,Y,38
-186,"BEARING""6300"" ZIP 1",Pack,21,1,1,Y,8850
-187,"BEARING""6301""ZIP 1",Pack,21,1,1,Y,5010
-188,"BEARING""6203""ZIP 1",Pack,21,1,1,Y,5070
+186,"BEARING""6300"" ZIP 1",Pack,21,1,1,Y,8770
+187,"BEARING""6301""ZIP 1",Pack,21,1,1,Y,4930
+188,"BEARING""6203""ZIP 1",Pack,21,1,1,Y,5010
 189,WIRING GS150 XANADU TAIWAN,Pack,21,1,1,Y,0
 190,WIRING STAR EURO XANADU TAIWAN,Pack,21,1,1,Y,27
 191,WIRING EURO CDI70 XANADU TAIWAN,Pack,21,1,1,Y,33
 192,"BEARING""6304""CJB ZIP1",Pack,21,1,1,Y,124
 193,REAR SHOCK HONDA TYPE RED ZIP,Pack,1,1,1,Y,4
-194,"CARBURETOR""PZ30"" ZIP1",Pack,21,1,1,Y,61
+194,"CARBURETOR""PZ30"" ZIP1",Pack,21,1,1,Y,58
 195,DRUM RUBBER ZIP1,Pack,21,1,1,Y,0
