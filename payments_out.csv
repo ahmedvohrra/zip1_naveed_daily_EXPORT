@@ -364,3 +364,5 @@ cashno,paydate,ccode,name,amount,remarks,collector_id,is_instrument,cheque_no,co
 366,2026-12-15,306,H.D.R LAHORE,60000,,1,N,,C
 367,2026-12-15,13,WELCOME BMS BRAKESHOE,40000,,1,N,,C
 368,2026-12-15,163,HAMID LHR,150000,,1,N,,C
+369,2026-12-16,395,ALI AKBER WIRING,43500,rcv imtiaz,1,N,,C
+370,2026-12-16,395,ALI AKBER WIRING,40000,rcv mansoor,1,N,,C
