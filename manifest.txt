@@ -1,4 +1,4 @@
-exported_at=2026-12-19 14:00:07
+exported_at=2026-12-21 06:12:06
 source=Oracle SID=new
 invoice_count=1954
 receipt_count=4389
